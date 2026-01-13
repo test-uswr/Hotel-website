@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daves Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+<header class="header">
+    <h1>Daves Hotel</h1>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to Daves Hotel</h2>
+    <p>Comfort • Luxury • Class</p>
+    <a href="rooms.html" class="btn">Book a Room</a>
+</section>
+<section class="booking-section">
+  <div class="booking-container">
+    <form action="booking.html" method="post" class="booking-form">
+      <div class="form-group">
+        <label for="checkin">Check-in:</label>
+        <input type="date" id="checkin" name="checkin" required>
+      </div>
+
+      <div class="form-group">
+        <label for="checkout">Check-out:</label>
+        <input type="date" id="checkout" name="checkout" required>
+      </div>
+
+      <div class="form-group">
+        <label for="guests">Guests:</label>
+        <input type="number" id="guests" name="guests" min="1" max="10" value="1">
+      </div>
+
+      <button type="submit">Check Availability</button>
+    </form>
+  </div>
+</section>
+
+<section class="accommodation">
+  <div class="accommodation-header">          
+      <h2>Our Accommodation</h2>
+      <a href="rooms.html" class="see-all">See all</a>
+  </div>
+
+<div class="room-preview">
+  <img src="IMAGES/A wide variety types of  rooms are available, from… - Copy.jpg">
+  <img src="IMAGES/download (5).jpg">
+  <img src="IMAGES/download (6).jpg">
+</div>
+</section>
+
+
+<footer>
+    <p>© 2025 Daves Hotel. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
